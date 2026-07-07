@@ -54,6 +54,25 @@ The script writes the following files to `/output`:
 - Duplicate scan passes are removed before reporting cleaned sensitive-content totals.
 - I used the Assembly's four-label framework instead of BC Government Protected A / B / C names.
 
+## Data Cleaning Approach
+
+I kept the original source files unchanged in the `/data` folder and used the Python script to create cleaned outputs in `/output`.
+
+The main cleaning steps were:
+
+- excluded the reported total row from `site_inventory.csv` because it is not a real site;
+- standardized blank text fields and current label values;
+- flagged blank, retired, or invalid labels instead of assuming they were valid;
+- converted PII match counts to numeric values where possible;
+- flagged non-numeric match counts, such as `many`, as unresolved instead of guessing a number;
+- removed duplicate scan-pass rows before reporting cleaned sensitive-content totals;
+- joined site inventory, PII detections, and sharing-link data into one site-level risk view;
+- flagged PII detections that did not match a known site in the site inventory;
+- combined sensitivity, label status, anonymous links, external sharing, and Copilot scope to prioritize remediation.
+
+I used Python because the cleaning and verification steps needed to be repeatable, transparent, and easy to review.
+
+
 ## Key Findings
 
 - The supplied data does not confirm that all 900 staff are licensed and Copilot-eligible.
