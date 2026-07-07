@@ -1,0 +1,4 @@
+check,result,interpretation
+Raw numeric SIN matches including duplicate scan pass,660,Not reliable for reporting because duplicate scan pass exists.
+Cleaned numeric SIN matches across mapped/unique scan rows,448,Minimum confirmed numeric SIN matches after de-duplication; excludes non-numeric/unmapped rows.
+Unresolved SIN rows,1,Requires source-system validation before total exposure can be claimed.

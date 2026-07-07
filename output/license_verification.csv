@@ -1,0 +1,6 @@
+metric,value,comment
+licence_file_records,25,Cannot validate 900 staff claim from a 25-row file.
+active_accounts,22,Active according to supplied file only.
+active_E7_accounts,16,Assumes E7 + active means Copilot eligible; must validate in Entra/M365 admin center.
+disabled_E7_accounts,3,Disabled accounts should not be counted as Copilot-ready.
+non_E7_or_service_records,6,Includes E5/E3/service/shared records.

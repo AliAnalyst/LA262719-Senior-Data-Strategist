@@ -1,0 +1,11 @@
+metric,value,comment
+real_sites_analyzed,24,Excludes the non-site TOTAL row.
+site_item_count_sum,157174,Sum of real site rows.
+reported_admin_total,196900,From TOTAL row in source file.
+item_count_reconciliation_gap,39726,Requires validation with source team.
+valid_new_schema_sites,16,Sites currently using Public/Internal/Confidential/Restricted exactly.
+blank_label_sites,2,Should be triaged; should not be defaulted to Public.
+retired_or_invalid_label_sites,6,Uses old or invalid label naming.
+sites_with_anonymous_links,5,Anonymous sharing should be blocked for non-Public sites.
+critical_risk_sites,5,Prioritize before Copilot enablement.
+high_risk_sites,6,Review and remediate with data owners.
